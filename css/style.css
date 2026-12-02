@@ -1,0 +1,391 @@
+/* =========================================
+   TAREFA 2.2: Reset, Box Model e Paleta
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #111827;
+    background-color: #FFFFFF;
+}
+
+/* =========================================
+   TAREFA 2.3: Cabeçalho Sticky + Z-index
+   ========================================= */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #FFF5EB;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #F3E5D8;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    font-size: 1.3rem;
+    color: #5C2B29;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 48px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #111827;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.menu a:hover {
+    color: #D97706;
+}
+
+/* =========================================
+   Estrutura Geral das Seções
+   ========================================= */
+section {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+h2 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: #111827;
+}
+
+.subtitulo-secao {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 36px 0 16px 0;
+}
+
+/* =========================================
+   TOPO (HERO) EM 2 COLUNAS IGUAL AO FIGMA
+   ========================================= */
+.hero-figma {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 48px;
+    padding-top: 48px;
+}
+
+.hero-esquerda {
+    flex: 1.5;
+}
+
+.hero-direita {
+    flex: 1;
+    text-align: center;
+    padding-top: 16px;
+}
+
+.hero-direita h1 {
+    font-size: 1.45rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 20px;
+    color: #111827;
+}
+
+/* =========================================
+   CAIXAS CINZA E CARDS BEGE DO FIGMA
+   ========================================= */
+.caixa-cinza {
+    background-color: #E5E7EB;
+    padding: 18px 22px;
+    border-radius: 8px;
+    font-size: 1.05rem;
+    line-height: 1.5;
+    margin-bottom: 28px;
+    max-width: 720px;
+}
+
+.card-bege {
+    background-color: #FFF5EB;
+    border-radius: 10px;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-bege:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.06);
+}
+
+/* Galeria Hero (Tarefa 2.3: Scroll Snap) */
+.grid-destaques-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+}
+
+.grid-destaques-mini figure {
+    scroll-snap-align: start;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.grid-3-colunas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.grid-2-colunas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.card-bege{
+    text-align: center;
+    margin: 10px 0;
+    font-size: 1.1rem;
+}
+
+.cargo {
+    text-align: center;
+    color: #5C2B29;
+    margin-bottom: 8px;
+}
+
+img {
+    /* width: 100%; */
+    /* height: 150px; */
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+/* =========================================
+   TAREFA 2.5: Botões com Gradiente e Hover
+   ========================================= */
+.btn-figma, .btn-figma-pequeno {
+    display: inline-block;
+    background: linear-gradient(135deg, #FFF5EB 0%, #FDE68A 100%);
+    color: #111827;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 12px 32px;
+    border-radius: 8px;
+    border: 1px solid #F3E5D8;
+    cursor: pointer;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.btn-figma-pequeno {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    margin-top: 12px;
+}
+
+.btn-figma:hover, .btn-figma-pequeno:hover {
+    transform: scale(1.04);
+    opacity: 0.9;
+}
+
+/* =========================================
+   TAREFA 2.4: Tabela Zebrada e Hover
+   ========================================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+
+caption {
+    text-align: left;
+    margin-bottom: 10px;
+    color: #4B5563;
+}
+
+th, td {
+    border: 1px solid #E5E7EB;
+    padding: 14px;
+    text-align: left;
+}
+
+thead, tfoot {
+    background-color: #FFF5EB;
+    color: #111827;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #F9FAFB;
+}
+
+tbody tr:hover {
+    background-color: #FFF5EB;
+}
+
+/* =========================================
+   TAREFA 2.3: Blog & Badges Sobrepostas
+   ========================================= */
+.blog-controles {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.form-busca {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-busca input {
+    padding: 8px 12px;
+    border: 1px solid #D1D5DB;
+    border-radius: 6px;
+}
+
+.form-busca button {
+    padding: 8px 16px;
+    background-color: #FFF5EB;
+    border: 1px solid #F3E5D8;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.filtros-blog ul {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+
+.filtros-blog a {
+    text-decoration: none;
+    background-color: #FFF5EB;
+    color: #111827;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+.blog-img-container {
+    position: relative;
+}
+
+.badge-categoria {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: #5C2B29;
+    color: #FFF5EB;
+    padding: 5px 12px;
+    border-radius: 16px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.blog-meta {
+    font-size: 0.85rem;
+    color: #4B5563;
+    margin-bottom: 8px;
+}
+
+/* =========================================
+   TAREFA 2.4: Formulário (:focus) e SVGs
+   ========================================= */
+.form-contato {
+    max-width: 600px;
+}
+
+.campo {
+    margin-bottom: 16px;
+}
+
+.campo label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.campo input, .campo select, .campo textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #D1D5DB;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+}
+
+.campo input:focus, .campo select:focus, .campo textarea:focus {
+    outline: none;
+    border-color: #D97706;
+    box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.2);
+}
+
+svg {
+    transition: fill 0.3s ease, transform 0.3s ease;
+}
+
+svg:hover {
+    fill: #D97706;
+    transform: scale(1.15);
+}
+
+.secao-dupla {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Cria 2 colunas iguais: esquerda e direita */
+    gap: 48px; /* Espaço entre o artigo e o formulário */
+    align-items: start; /* Alinha ambos pelo topo */
+}
+
+.contato-coluna {
+    width: 100%;
+}
+
+/* =========================================
+   Rodapé
+   ========================================= */
+footer {
+    background-color: #FFF5EB;
+    border-top: 1px solid #F3E5D8;
+    padding: 28px 60px;
+    margin-top: 48px;
+}
+
+.footer-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.redes-sociais {
+    display: flex;
+    gap: 16px;
+}
+
+.redes-sociais a, .btn-topo {
+    color: #5C2B29;
+    text-decoration: none;
+    font-weight: 600;
+}
